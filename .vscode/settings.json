@@ -1,0 +1,4 @@
+{
+    "cmake.sourceDirectory": "${workspaceFolder}/weather_frame",
+    "cmake.buildDirectory": "${workspaceFolder}/weather_frame/build"
+}
